@@ -17,3 +17,20 @@
 - 🌍 [Create with OMGithub](https://go.ondev.store/).
 - 🧬 [Explore the remix source](https://github.com/TenkozPrime/Demon_Slayer_The_Wave).
 <!-- omgithub:readme:end -->
+
+## Play the prototype
+
+Open `index.html` in a browser, or serve this folder locally:
+
+```sh
+python3 -m http.server 3002
+```
+
+Then visit <http://localhost:3002>.
+
+- Choose a fighter and mode, then press **Start**.
+- Move with **WASD / arrow keys** or the on-screen joystick.
+- **J** attacks, **K** uses a charged skill, **Space** dodges, **L** activates the Mark, and **Esc** pauses.
+- The pause panel includes rematch and low/high render quality controls.
+
+The playable prototype includes local CPU matches, story chapter progression, character-specific combat effects, and a mobile touch layout. Online is an exhibition placeholder; it does not connect to matchmaking or other players. See [`GDD.md`](GDD.md) for the complete concept and design scope.
